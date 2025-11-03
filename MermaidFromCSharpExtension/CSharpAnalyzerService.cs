@@ -1,11 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.Composition;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace MermaidFromCSharpExtension
 {
+    [Export(typeof(CSharpAnalyzerService))]
+    [PartCreationPolicy(CreationPolicy.Shared)]
     public class CSharpAnalyzerService
     {
         public string GenerateMermaidFromCSharp(string targetTag)

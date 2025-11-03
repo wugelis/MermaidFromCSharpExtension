@@ -1,11 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.Composition;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace MermaidFromCSharpExtension
 {
+    [Export(typeof(MermaidRendererService))]
+    [PartCreationPolicy(CreationPolicy.Shared)]
     public class MermaidRendererService
     {
         public string RenderMermaidToHtml(string mermaidSyntax)

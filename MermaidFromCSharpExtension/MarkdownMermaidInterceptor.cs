@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.Composition;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,11 +11,14 @@ namespace MermaidFromCSharpExtension
     /// 假設 SDK 提供某 Markdown 渲染攔截器介面：IMarkdownRendererInterceptor
     /// 若實際 SDK 名稱不同，請改為對應名稱
     /// </summary>
+    [Export(typeof(MarkdownMermaidInterceptor))]
+    [PartCreationPolicy(CreationPolicy.Shared)]
     public class MarkdownMermaidInterceptor /* : IMarkdownRendererInterceptor */
     {
         private readonly CSharpAnalyzerService _analyzerService;
         private readonly MermaidRendererService _rendererService;
 
+        [ImportingConstructor]
         public MarkdownMermaidInterceptor(CSharpAnalyzerService analyzerService, MermaidRendererService rendererService)
         {
             _analyzerService = analyzerService;

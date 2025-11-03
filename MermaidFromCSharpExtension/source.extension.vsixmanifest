@@ -6,7 +6,7 @@
         <Description xml:space="preserve">VS 的 Markdown 處理與 Mermaid 支援外掛程式</Description>
         <Tags>mermaid;markdown;csharp;diagram</Tags>
     </Metadata>
-    <Installation>
+    <Installation AllUsers="true">
         <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[17.0, )">
             <ProductArchitecture>amd64</ProductArchitecture>
         </InstallationTarget>
