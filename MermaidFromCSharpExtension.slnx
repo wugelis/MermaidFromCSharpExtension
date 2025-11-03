@@ -4,7 +4,7 @@
     <Platform Name="arm64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MermaidFromCSharpExtension/MermaidFromCSharpExtension.csproj">
+  <Project Path="MermaidFromCSharpExtension/MermaidFromCSharpExtension.csproj" Id="5c9d2c94-5a31-42bd-8985-6e37e306713f">
     <Platform Solution="*|arm64" Project="arm64" />
     <Platform Solution="*|x86" Project="x86" />
   </Project>
